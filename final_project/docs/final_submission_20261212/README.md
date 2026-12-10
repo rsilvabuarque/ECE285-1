@@ -31,12 +31,7 @@ and supporting ablations.
 6. Test mask-specific information and layer-order steering with a richer encoder. Compare energy-only yield and joint energy-and-order yield against their respective controls.
 7. Discuss generality, assessment limitations, and downstream validation.
 
-Budget eight body pages plus room for a ninth page of ablations. The final-report
-announcement gives nine pages excluding references, and an earlier guideline gave
-eight. The abstract and most of the introduction should fit on the first page.
-Beihao has about two body pages for the ablations, figure and joint table. The available
-generative evidence supports this paper. An MLIP fine-tuning test with new DFT
-labels belongs in a follow-up with a separately held-out physical reference.
+The final NeurIPS manuscript has nine body pages and one page of references. Section 6 includes the paired latent interventions, Beihao's three-panel latent-use figure and the symmetry-corrected joint-yield table. Improved MLIP accuracy on new DFT data remains a follow-up question.
 
 ## AI-assisted writing
 
