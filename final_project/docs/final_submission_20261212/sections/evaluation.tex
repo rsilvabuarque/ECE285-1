@@ -38,6 +38,17 @@ For each of the $9\times2=18$ requests, Eq.~\eqref{eq:useful-yield}
 counts only orbits that also meet the order criterion. We average the
 18 yields equally, using 512 attempts each, or 9,216 per fit.
 
+The six Li planes of this parent are equally spaced. For the final joint
+score we use their exact heights $h_i=\ell_i/6$ with $\ell_i=0,\ldots,5$.
+The original implementation used the decimal coordinates in the structure
+file. Those coordinates split some physically tied values of $P$ across a
+quartile boundary. Ties are common: in the middle mixed-reference energy
+window, 90 of 228 TRAIN masks share the lower order quartile. We recomputed
+the order quartiles on TRAIN and rescored the same 414,720 joint attempts
+after generation. The exact-plane score is invariant under all 288 parent
+permutations. The generators, requests sent to them, and energy windows
+are those of the original experiment.
+
 TRAIN determines feature scaling, quantiles, probe directions, and
 calibrated latent proposals. We evaluate generated masks on the regularly
 inspected SEARCH development pool. The separate TEST partition remains

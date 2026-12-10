@@ -18,6 +18,15 @@ whether the objective is to use a latent representation to explore
 structural changes or to maximize the number of proposals satisfying a
 specific request.
 
+Two design choices help interpret these results. The SOAP projection adds
+encoder parameters as well as structural information. A parameter-matched
+encoder with the same decoder would help separate those effects. Also,
+each TRAIN orbit contributes one energy rank, regardless of how many
+symmetry-equivalent masks it represents. A generator that spans these ranks
+can provide diverse starting arrangements for calculations. Predicting
+their equilibrium populations would additionally require multiplicities
+and a finite-temperature free-energy model.
+
 These findings concern vacancy patterns of layered LCO on surrogate-scored
 development benchmarks. They apply to the specified parent cells, symmetry
 groups, and geometry protocols. Independent DFT rankings would help

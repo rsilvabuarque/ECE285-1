@@ -1,5 +1,7 @@
 # Varad's revision guide
 
+**Final report update.** The [final PDF](main.pdf) and [draw audit](../../artifacts/final_paper_20261212/draws/README.md) supersede the original joint-yield numbers in this writing handoff. Using exact layer symmetry, the mixed-reference scores are 11.80% (SOAP), 11.81% (calibrated SOAP) and 15.77% (explicit-order AR).
+
 [Read the paper overview and DGM primer](PAPER_OVERVIEW.md)
 
 Your three-page preview explains the exact-count decoder clearly and makes the

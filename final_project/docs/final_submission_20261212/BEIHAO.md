@@ -1,5 +1,7 @@
 # Beihao’s guide to Section 6
 
+**Final report update.** The [final PDF](main.pdf) and [draw audit](../../artifacts/final_paper_20261212/draws/README.md) supersede the original joint-yield numbers in this writing handoff. Using exact layer symmetry, the mixed-reference scores are 11.80% (SOAP), 11.81% (calibrated SOAP) and 15.77% (explicit-order AR).
+
 [Current report PDF](main.pdf) · [Editable Section 6](sections/ablations_beihao.tex) · [Paper overview and DGM primer](PAPER_OVERVIEW.md)
 
 **Your assignment is to review and revise the working text in Section 6 in your own voice.** Ricardo has defined the energy and order requests in Section 3.2. Varad has shown in Section 5 that the radial decoder can change individual masks when its latent changes, yet its energy-window yield barely moves. Section 6 now contains a working draft, the latent intervention figure and the joint-yield table. This is an editorial starting point for your contribution. If you have already written a draft, reconcile it with these results and keep your explanations where they communicate the evidence more clearly.

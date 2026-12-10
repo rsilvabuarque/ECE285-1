@@ -5,8 +5,10 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb,booktabs,tabularx,graphicx,microtype}
 \usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Conditional Generation of Lithium-Vacancy Configurations for Cathode Relithiation},
+  pdfauthor={Ricardo Silva Buarque, Beihao Gu, Varad Kottawar}}
 \makeatletter
-\renewcommand{\@noticestring}{ECE 285: Deep Generative Models, UC San Diego. Fall 2026. Collaboration draft.}
+\renewcommand{\@noticestring}{ECE 285, Deep Generative Models. University of California San Diego, Fall 2026.}
 \makeatother
 \title{Conditional Generation of Lithium-Vacancy\\Configurations for Cathode Relithiation}
 \author{Ricardo Silva Buarque \quad Beihao Gu \quad Varad Kottawar\\
@@ -42,14 +44,17 @@ University of California San Diego}
 \input{sections/results_varad}
 \input{sections/collapse_varad}
 \input{sections/ablations_beihao}
+\clearpage
 \input{sections/conclusion}
 
 \paragraph{Code and data availability.}
-Training and evaluation code, compact per-seed results, and development
-energy tables are available in the
-\href{https://github.com/rsilvabuarque/ECE285-1/tree/project/final-paper-20261208/final_project}{project repository}.
-The archive documents reference-specific splits and reproducibility commands.
+The \href{https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation}{project repository}
+provides training and scoring code, development energy tables, per-fit results,
+and scripts to regenerate the figures and tables. Trained generator checkpoints
+are available with the
+\href{https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/tag/v1.0.0}{versioned release}.
 
+\clearpage
 \bibliographystyle{plainnat}
 \bibliography{references}
 \end{document}

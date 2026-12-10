@@ -272,8 +272,9 @@ entry averages five paired fits or sampler replicates.
   three references. In the mixed reference, calibrating latent sampling
   improves SOAP energy-only yield from 21.43% to 23.74%. Radial AR gives
   26.60% on that energy-only task. On the separate joint task, original
-  SOAP, calibrated SOAP and explicitly order-conditioned AR give 9.38%,
-  9.41% and 11.72%, respectively, in the mixed reference.
+  SOAP, calibrated SOAP and explicitly order-conditioned AR give 11.80%,
+  11.81% and 15.77%, respectively, in the mixed reference. The final table
+  scores exact layer ties on the same draws. [Draw-level verification](../../artifacts/final_paper_20261212/draws/README.md)
 - **The choice of spatial features and decoder matters.** Splitting radial
   context into three distance shells helped both N48 models in the matched
   comparison. The tested angular features gave no consistent gain. In the

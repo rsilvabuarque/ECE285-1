@@ -1,14 +1,15 @@
 # Final paper writing packet
 
-**Read the [current report PDF](main.pdf).** Its [LaTeX source](main.tex)
+**Read the [final report PDF](main.pdf) or open the [instructor repository](https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation).** Its [LaTeX source](main.tex)
 combines Ricardo's sections, [Varad's contribution](https://github.com/rsilvabuarque/ECE285-1/pull/2)
-with the review corrections, and a working Section 6 for Beihao to review
-and revise. The [earlier review PDF](reviews/ricardo_varad_pr2_reviewed.pdf)
+and [Beihao’s ablations and physical-control study](https://github.com/rsilvabuarque/ECE285-1/pull/3), with the numerical review corrections. The remaining guides preserve the authors’ writing handoffs. The [earlier review PDF](reviews/ricardo_varad_pr2_reviewed.pdf)
 records the version before the Section 6 additions.
 
 **Start with the [paper overview and DGM primer](PAPER_OVERVIEW.md).** It maps
 the sections to their authors, explains how AR and CVAE work on vacancy
 masks, and summarizes the evidence behind the paper's claims.
+
+**Table 2 uses exact symmetry ties.** Its fit-level scores and the historical comparison can be [recomputed from the saved proposals](../../artifacts/final_paper_20261212/draws/README.md).
 
 **Beihao's section starts where Varad's ends.** Use the [updated guide](BEIHAO.md)
 for the SOAP steering experiment, calibration, joint energy-and-order scoring,
@@ -82,6 +83,7 @@ paper's figures and tables from the checked-in evidence, install Matplotlib and 
 ```bash
 python final_project/docs/final_submission_20261212/make_figures.py
 python final_project/docs/final_submission_20261212/make_varad_figure.py
+python final_project/docs/final_submission_20261212/make_beihao_figure.py
 ```
 
 Branch from the shared writing branch. Use your own branch name and submit a

@@ -96,6 +96,9 @@ def make_workflow():
 
 
 def make_joint_table():
+    audit = PAPER.parents[1] / "artifacts/final_paper_20261212/draws/joint_check/joint_summary.csv"
+    with audit.open(newline="") as handle:
+        exact = {(r["reference"], r["method"]): r for r in csv.DictReader(handle)}
     methods = (
         ("SOAP CVAE", "SOAP_CVAE"),
         ("Window-calibrated SOAP CVAE", "SOAP_CVAE_calibrated"),
@@ -105,13 +108,16 @@ def make_joint_table():
     for label, method in methods:
         cells = [label]
         for reference in REFERENCES:
-            mean, sd = summary["joint", method, "joint_targeted_novel_yield_mean", reference]
+            row = exact[reference, method]
+            mean = float(row["exact_plane_percent_mean"])
+            sd = float(row["exact_plane_percent_sd"])
             cells.append(rf"\({mean:.2f}\pm{sd:.2f}\)")
         rows.append(" & ".join(cells) + r" \\")
     header = r"""\begin{table}[tb]
 \centering
 \caption{Novel yield (\%) when both energy and layer order are requested
-on the 24-site catalogue. Entries are means and sample standard deviations
+on the 24-site catalogue, using the symmetry-invariant six-plane order
+score. Entries are means and sample standard deviations
 over five fits. The first model in each column scores the energy, and
 the second relaxes the geometry.}
 \label{tab:n24-joint}

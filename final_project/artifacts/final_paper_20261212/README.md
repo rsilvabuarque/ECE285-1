@@ -1,5 +1,7 @@
 # Evidence for the ECE 285 final report
 
+For the published Table 2 use the [exact six-layer joint scores](draws/joint_check/joint_summary.csv). The [draw-level audit](draws/README.md) preserves and reproduces the original coordinate-based readout and the final symmetry-invariant score on the same masks. The historical tables below retain their original labels. The standalone [instructor release](https://github.com/rsilvabuarque/ECE285-cathode-vacancy-generation/releases/tag/v1.0.0) supplies trained generator weights.
+
 The packet contains the numerical inputs to the report figures, matched fit-level evidence, and the data needed to reproduce training and development scoring for the half-lithiated 24-site parent. All paths below are relative to this directory.
 
 | Evidence | Start here |
@@ -12,7 +14,7 @@ The packet contains the numerical inputs to the report figures, matched fit-leve
 
 The three 24-site energy definitions share the same masks and cell shape. In `mixed`, UMA evaluates structures at MACE-relaxed endpoints. In `uma` and `mace`, each potential evaluates its own relaxed endpoints. Relaxation held the cell fixed. The generator outputs a binary mask on the pristine parent, and the archived energies label that mask through the chosen endpoint convention. Keep the teacher-specific energy cutoffs with their own energy definition.
 
-Each `data/{mixed,uma,mace}` directory has the same 2,048 TRAIN and 128 VAL masks in `learning.npz`, along with the TRAIN-derived coarse schema, percentile calibration, and two layer-order targets per energy window. `SEARCH_reference.npz` pairs 9,856 enumerated orbit identities with scalar energies in eV per 84-atom cell. It includes the TRAIN identities so the scorer can detect them, leaving 7,808 novelty-eligible SEARCH identities. That table supports development scoring. The separate VAL reference is for validation. Its mixed copy restores eV per cell from the exact VAL records used by the original fit. This packet contains no TEST identities or energies, no raw proposal archives, and no learned checkpoint weights.
+Each `data/{mixed,uma,mace}` directory has the same 2,048 TRAIN and 128 VAL masks in `learning.npz`, along with the TRAIN-derived coarse schema, percentile calibration, and two layer-order targets per energy window. `SEARCH_reference.npz` pairs 9,856 enumerated orbit identities with scalar energies in eV per 84-atom cell. It includes the TRAIN identities so the scorer can detect them, leaving 7,808 novelty-eligible SEARCH identities. That table supports development scoring. The separate VAL reference is for validation. Its mixed copy restores eV per cell from the exact VAL records used by the original fit. The published draw file records SEARCH row indices and uses a sentinel for every proposal outside SEARCH. Protected TEST identities and energies remain sealed.
 
 From the `final_project` directory, verify the packet with Python 3.11 or newer and NumPy. The project's learning environment includes NumPy.
 

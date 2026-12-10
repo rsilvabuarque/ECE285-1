@@ -18,7 +18,10 @@ TRAIN prefix (teacher forcing); generation uses the model's own samples.
 
 \paragraph{AR and CVAE.} The AR model fits Eq.~\eqref{eq:ar-factor} without $z$
 by minimizing the Bernoulli NLL over unforced sites. The CVAE's encoder reads
-the full mask and request and outputs
+the full mask on a periodic graph. Two message-passing layers combine
+information from neighboring atoms and candidate Li sites, weighted by
+distance. We average the features separately over the candidate Li sites
+and the Co/O host, then combine both averages with the request to obtain
 $q_\phi(z\mid o,c)=\mathcal N(\mu_\phi,\operatorname{diag}\sigma^2_\phi)$. We
 draw $z=\mu_\phi+\sigma_\phi\odot\epsilon$, $\epsilon\sim\mathcal N(0,I)$, pass
 it to the decoder at every site, and minimize
