@@ -31,7 +31,7 @@ and supporting ablations.
 6. Test mask-specific information and layer-order steering with a richer encoder. Compare energy-only yield and joint energy-and-order yield against their respective controls.
 7. Discuss generality, assessment limitations, and downstream validation.
 
-The final NeurIPS manuscript has nine body pages and one page of references. Section 6 includes the paired latent interventions, Beihao's three-panel latent-use figure and the symmetry-corrected joint-yield table. Improved MLIP accuracy on new DFT data remains a follow-up question.
+The final NeurIPS manuscript has eight body pages and one page of references. Section 6 includes the paired latent interventions, Beihao's three-panel latent-use figure and the symmetry-corrected joint-yield table. Improved MLIP accuracy on new DFT data remains a follow-up question.
 
 ## AI-assisted writing
 
